@@ -1,0 +1,65 @@
+# ==============================
+# Eclipse / Spring Tool Suite
+# ==============================
+.metadata/
+.recommenders/
+.sts4-cache/
+.springBeans
+.project
+.classpath
+.settings/
+
+# ==============================
+# Maven
+# ==============================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# ==============================
+# Java
+# ==============================
+*.class
+*.jar
+*.war
+*.ear
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# IntelliJ IDEA
+# ==============================
+.idea/
+*.iml
+
+# ==============================
+# VS Code
+# ==============================
+.vscode/
+
+# ==============================
+# OS files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Environment / Secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# Local application configuration
+# ==============================
+application-local.properties
+application-local.yml
+application-secret.properties
+application-secret.yml
